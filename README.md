@@ -43,3 +43,22 @@ docker compose up --build
 服务启动后，打开 [本地前端](http://localhost:5173)。分别查看[前端](frontend/)、[后端](backend/)与 [Compose 配置](docker-compose.yml)了解实现。单容器部署使用根目录的 [Dockerfile](Dockerfile)，暴露端口 `7860`，健康检查路径为 `/health`。
 
 [Hugging Face Spaces 配置参考](https://huggingface.co/docs/hub/spaces-config-reference)
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fpaper-atlas&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fpaper-atlas&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fpaper-atlas&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/paper-atlas">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2Fpaper-atlas&type=date&legend=top-left)
