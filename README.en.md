@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rimagination/scansci-portal/main/assets/covers/paper-atlas-handdrawn-minimal-1200.webp" alt="Paper Atlas" width="620">
+</p>
+
 # Paper Atlas
 
 [简体中文](./README.md) · **English**
