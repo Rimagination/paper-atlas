@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/Rimagination/scansci-portal/main/assets/covers/paper-atlas-handdrawn-minimal-1200.webp" alt="Paper Atlas" width="620">
 </p>
 
+<div align="center">
+
 # Paper Atlas
 
 **简体中文** · [English](../README.en.md)
@@ -9,6 +11,8 @@
 **[打开 Paper Atlas 论文图谱](https://paperatlas.scansci.com/)**
 
 从一篇熟悉的论文出发，用标题或 DOI 找到相关研究。先在图谱上观察相邻论文，再切换到列表和详情，决定下一篇读什么。
+
+</div>
 
 ## 快速开始
 

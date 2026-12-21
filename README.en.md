@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/Rimagination/scansci-portal/main/assets/covers/paper-atlas-handdrawn-minimal-1200.webp" alt="Paper Atlas" width="620">
 </p>
 
+<div align="center">
+
 # Paper Atlas
 
 [简体中文](./.github/README.md) · **English**
@@ -9,6 +11,8 @@
 **[Open Paper Atlas](https://paperatlas.scansci.com/)**
 
 Explore a paper citation graph from a title or DOI. Inspect nearby studies on the map, then use the list and detail views to choose what to read next.
+
+</div>
 
 ## Quick start
 
