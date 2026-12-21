@@ -4,7 +4,7 @@
 
 # Paper Atlas
 
-[简体中文](./README.md) · **English**
+[简体中文](./.github/README.md) · **English**
 
 **[Open Paper Atlas](https://paperatlas.scansci.com/)**
 
